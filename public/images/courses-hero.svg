@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 470" width="700" height="470" role="img" aria-label="Seekho Computer courses: Basic Computer, MS Office, Tally with GST, Web Development, and Python">
+  <defs>
+    <filter id="cardShadow" x="-15%" y="-15%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#1D1D1D" flood-opacity="0.12"/>
+    </filter>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+
+  <!-- Subtle warm ambient accent behind the fan (blends with #F9EFED cream hero) -->
+  <circle cx="350" cy="245" r="165" fill="#FDE6E1" opacity="0.75" filter="url(#softGlow)"/>
+  <circle cx="435" cy="195" r="105" fill="#E7EFFF" opacity="0.65" filter="url(#softGlow)"/>
+
+  <!-- Card 1: BASIC COMPUTER (far left) -->
+  <g transform="translate(260 385) rotate(-26) translate(-110 -310)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="220" height="310" rx="18" fill="#FFFFFF" stroke="#1D1D1D" stroke-width="2.5"/>
+    <!-- Header icon: Monitor -->
+    <rect x="20" y="22" width="26" height="19" rx="3" fill="none" stroke="#1D1D1D" stroke-width="2.2"/>
+    <line x1="27" y1="46" x2="39" y2="46" stroke="#1D1D1D" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="33" y1="41" x2="33" y2="46" stroke="#1D1D1D" stroke-width="2.2"/>
+    <text x="54" y="38" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="14" font-weight="800" fill="#1D1D1D" letter-spacing="0.02em">BASIC COMPUTER</text>
+    <!-- Illustration inside card -->
+    <rect x="26" y="80" width="168" height="118" rx="12" fill="#E7EFFF"/>
+    <rect x="44" y="98" width="132" height="78" rx="8" fill="#FFFFFF" stroke="#3D7DFF" stroke-width="2.2"/>
+    <rect x="56" y="112" width="48" height="8" rx="4" fill="#3D7DFF"/>
+    <rect x="56" y="128" width="90" height="6" rx="3" fill="#CBD9F7"/>
+    <rect x="56" y="140" width="70" height="6" rx="3" fill="#CBD9F7"/>
+    <rect x="88" y="176" width="44" height="12" rx="3" fill="#3D7DFF"/>
+    <rect x="74" y="188" width="72" height="6" rx="3" fill="#1D1D1D"/>
+    <rect x="44" y="246" width="132" height="32" rx="16" fill="#E7EFFF"/>
+    <text x="110" y="267" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12" font-weight="800" fill="#2457D6" text-anchor="middle">START BASICS</text>
+  </g>
+
+  <!-- Card 2: MS OFFICE -->
+  <g transform="translate(300 378) rotate(-14) translate(-110 -310)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="220" height="310" rx="18" fill="#FFFFFF" stroke="#CF3A1D" stroke-width="2.5"/>
+    <!-- Header icon: Sheet/Doc -->
+    <rect x="20" y="20" width="22" height="26" rx="3" fill="#FDE6E1" stroke="#CF3A1D" stroke-width="2"/>
+    <line x1="25" y1="28" x2="37" y2="28" stroke="#CF3A1D" stroke-width="2" stroke-linecap="round"/>
+    <line x1="25" y1="34" x2="37" y2="34" stroke="#CF3A1D" stroke-width="2" stroke-linecap="round"/>
+    <line x1="25" y1="40" x2="33" y2="40" stroke="#CF3A1D" stroke-width="2" stroke-linecap="round"/>
+    <text x="50" y="38" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="15" font-weight="800" fill="#1D1D1D" letter-spacing="0.02em">MS OFFICE</text>
+    <!-- Illustration inside card -->
+    <rect x="26" y="80" width="168" height="130" rx="12" fill="#FDE6E1"/>
+    <rect x="42" y="96" width="136" height="98" rx="8" fill="#FFFFFF" stroke="#EE4D2F" stroke-width="2"/>
+    <rect x="42" y="96" width="136" height="22" rx="8" fill="#EE4D2F"/>
+    <rect x="54" y="130" width="32" height="16" rx="3" fill="#FDE6E1"/>
+    <rect x="94" y="130" width="32" height="16" rx="3" fill="#E7EFFF"/>
+    <rect x="134" y="130" width="32" height="16" rx="3" fill="#FDE6E1"/>
+    <rect x="54" y="154" width="32" height="26" rx="3" fill="#3D7DFF"/>
+    <rect x="94" y="164" width="32" height="16" rx="3" fill="#EE4D2F"/>
+    <rect x="134" y="150" width="32" height="30" rx="3" fill="#1D1D1D"/>
+    <rect x="44" y="246" width="132" height="32" rx="16" fill="#FDE6E1"/>
+    <text x="110" y="267" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12" font-weight="800" fill="#CF3A1D" text-anchor="middle">WORD &amp; EXCEL</text>
+  </g>
+
+  <!-- Card 3: TALLY + GST -->
+  <g transform="translate(353 372) rotate(-3) translate(-110 -310)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="220" height="310" rx="18" fill="#FFFFFF" stroke="#1D1D1D" stroke-width="2.5"/>
+    <!-- Header icon: Calculator -->
+    <rect x="20" y="19" width="22" height="27" rx="4" fill="#F2F4F8" stroke="#1D1D1D" stroke-width="2"/>
+    <rect x="24" y="23" width="14" height="6" rx="1" fill="#3D7DFF"/>
+    <circle cx="26" cy="34" r="1.5" fill="#1D1D1D"/><circle cx="31" cy="34" r="1.5" fill="#1D1D1D"/><circle cx="36" cy="34" r="1.5" fill="#1D1D1D"/>
+    <circle cx="26" cy="40" r="1.5" fill="#1D1D1D"/><circle cx="31" cy="40" r="1.5" fill="#1D1D1D"/><circle cx="36" cy="40" r="1.5" fill="#1D1D1D"/>
+    <text x="50" y="38" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="15" font-weight="800" fill="#1D1D1D" letter-spacing="0.02em">TALLY + GST</text>
+    <!-- Illustration inside card -->
+    <rect x="28" y="80" width="164" height="132" rx="12" fill="#F2F5FA"/>
+    <rect x="52" y="92" width="116" height="108" rx="10" fill="#2A3342"/>
+    <rect x="64" y="104" width="92" height="26" rx="5" fill="#D7E6FF"/>
+    <text x="148" y="122" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="13" font-weight="800" fill="#1D1D1D" text-anchor="end">₹ 18,450</text>
+    <rect x="64" y="140" width="20" height="14" rx="3" fill="#4E5B70"/>
+    <rect x="90" y="140" width="20" height="14" rx="3" fill="#4E5B70"/>
+    <rect x="116" y="140" width="20" height="14" rx="3" fill="#4E5B70"/>
+    <rect x="142" y="140" width="14" height="48" rx="3" fill="#EE4D2F"/>
+    <rect x="64" y="160" width="20" height="14" rx="3" fill="#4E5B70"/>
+    <rect x="90" y="160" width="20" height="14" rx="3" fill="#4E5B70"/>
+    <rect x="116" y="160" width="20" height="14" rx="3" fill="#4E5B70"/>
+    <rect x="44" y="246" width="132" height="32" rx="16" fill="#E7EFFF"/>
+    <text x="110" y="267" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12" font-weight="800" fill="#2457D6" text-anchor="middle">GST BILLING</text>
+  </g>
+
+  <!-- Card 4: WEB DEV -->
+  <g transform="translate(410 376) rotate(9) translate(-110 -310)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="220" height="310" rx="18" fill="#FFFFFF" stroke="#1D1D1D" stroke-width="2.5"/>
+    <!-- Header icon: </> -->
+    <text x="20" y="38" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="16" font-weight="800" fill="#3D7DFF">&lt;/&gt;</text>
+    <text x="54" y="38" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="15" font-weight="800" fill="#1D1D1D" letter-spacing="0.02em">WEB DEV</text>
+    <!-- Illustration inside card -->
+    <rect x="26" y="80" width="168" height="132" rx="12" fill="#E7EFFF"/>
+    <rect x="38" y="96" width="144" height="100" rx="10" fill="#1D2430"/>
+    <circle cx="52" cy="108" r="3.5" fill="#EE4D2F"/>
+    <circle cx="63" cy="108" r="3.5" fill="#FFC83D"/>
+    <circle cx="74" cy="108" r="3.5" fill="#3DDC84"/>
+    <rect x="48" y="124" width="60" height="7" rx="3.5" fill="#3D7DFF"/>
+    <rect x="48" y="138" width="110" height="7" rx="3.5" fill="#9DBFFF"/>
+    <rect x="48" y="152" width="84" height="7" rx="3.5" fill="#EE4D2F"/>
+    <rect x="48" y="166" width="96" height="7" rx="3.5" fill="#E5E9F0"/>
+    <rect x="44" y="246" width="132" height="32" rx="16" fill="#1D1D1D"/>
+    <text x="110" y="267" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">HTML • CSS • JS</text>
+  </g>
+
+  <!-- Card 5: PYTHON (front-most right) -->
+  <g transform="translate(467 388) rotate(20) translate(-110 -310)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="224" height="314" rx="18" fill="#FFFFFF" stroke="#1D1D1D" stroke-width="2.5"/>
+    <!-- Python two-tone icon -->
+    <rect x="20" y="19" width="16" height="16" rx="5" fill="#3D7DFF"/>
+    <rect x="28" y="27" width="16" height="16" rx="5" fill="#FFC83D"/>
+    <circle cx="25" cy="24" r="1.5" fill="#FFFFFF"/>
+    <circle cx="39" cy="38" r="1.5" fill="#1D1D1D"/>
+    <text x="52" y="38" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="18" font-weight="800" fill="#1D1D1D" letter-spacing="0.02em">PYTHON</text>
+
+    <!-- Soft backdrop blob inside card -->
+    <circle cx="112" cy="148" r="68" fill="#FDE6E1"/>
+
+    <!-- Code editor window -->
+    <rect x="26" y="78" width="172" height="120" rx="12" fill="#14181F"/>
+    <path d="M26,90 a12,12 0 0 1 12,-12 h148 a12,12 0 0 1 12,12 v10 h-172 z" fill="#CF3A1D"/>
+    <circle cx="40" cy="89" r="3.5" fill="#FFFFFF" opacity="0.9"/>
+    <circle cx="51" cy="89" r="3.5" fill="#FFC83D"/>
+    <circle cx="62" cy="89" r="3.5" fill="#3DDC84"/>
+
+    <!-- Code lines -->
+    <rect x="40" y="114" width="44" height="6" rx="3" fill="#EE4D2F"/>
+    <rect x="90" y="114" width="66" height="6" rx="3" fill="#7FB0FF"/>
+    <rect x="52" y="128" width="84" height="6" rx="3" fill="#E7E7E7"/>
+    <rect x="52" y="142" width="58" height="6" rx="3" fill="#FFC83D"/>
+    <rect x="116" y="142" width="42" height="6" rx="3" fill="#3DDC84"/>
+    <rect x="40" y="156" width="72" height="6" rx="3" fill="#7FB0FF"/>
+    <rect x="40" y="170" width="98" height="6" rx="3" fill="#E7E7E7" opacity="0.7"/>
+
+    <!-- Floating </> badge -->
+    <rect x="18" y="148" width="42" height="36" rx="8" fill="#EE4D2F" stroke="#FFFFFF" stroke-width="2"/>
+    <text x="39" y="171" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">&lt;/&gt;</text>
+
+    <!-- Floating Python emblem badge -->
+    <rect x="134" y="168" width="68" height="46" rx="10" fill="#EE4D2F" stroke="#FFFFFF" stroke-width="2"/>
+    <rect x="150" y="177" width="18" height="18" rx="6" fill="#FFC83D"/>
+    <rect x="160" y="185" width="18" height="18" rx="6" fill="#3D7DFF"/>
+    <circle cx="155" cy="182" r="1.8" fill="#1D1D1D"/>
+    <circle cx="173" cy="198" r="1.8" fill="#FFFFFF"/>
+
+    <!-- CTA pill button -->
+    <rect x="34" y="244" width="156" height="36" rx="18" fill="#CF3A1D"/>
+    <text x="112" y="267" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.03em">LEARN PYTHON</text>
+  </g>
+</svg>
